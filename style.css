@@ -1,0 +1,72 @@
+/* === GENERAL === */
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: white;
+  color: black;
+}
+
+h1, h2, h3 {
+  color: darkblue;
+}
+
+/* === Header === */
+.header {
+  text-align: center;
+  padding: 10px;
+  border-bottom: 2px solid darkblue;
+}
+
+.header p {
+  margin: 3px;
+}
+
+/* === Navigation === */
+.menu {
+  background-color: darkblue;
+  text-align: center;
+  padding: 12px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+/* === Sections === */
+.section {
+  max-width: 700px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+/* === Home === */
+#home {
+  text-align: center;
+}
+
+#home img {
+  width: 180px;
+  border: 2px solid darkblue;
+}
+
+/* === About Me === */
+.box {
+  border: 1px solid gray;
+  padding: 5px 20px;
+  margin-bottom: 15px;
+}
+
+/* === Contact === */
+#contact {
+  text-align: center;
+}
+
+/* === Responsive === */
+@media (max-width: 600px) {
+  .menu a {
+    display: block;
+    margin: 10px;
+  }
+}
